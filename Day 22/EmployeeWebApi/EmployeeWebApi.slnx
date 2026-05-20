@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EFEmployeeLibrary/EFEmployeeLibrary.csproj" />
+  <Project Path="EmployeeMvcApp/EmployeeMvcApp.csproj" />
+  <Project Path="EmployeeWebApi/EmployeeWebApi.csproj" />
+</Solution>

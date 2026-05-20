@@ -1,0 +1,29 @@
+namespace NS1 {
+  public class C1
+  {
+    private int a;
+    protected int b;
+    internal int c;
+    protected internal int d;
+    public int e;
+  }
+  class C2
+  {
+    a:no, b:no, c:yes, d:yes, e:yes
+  }
+  class C3 : C1
+  {
+    a:no, b:yes, c:yes, d:yes, e:yes
+  }
+}
+namespace NS2 {
+  class C4
+  {
+    a:no, b:no, c:no, d:no, e:yes
+  }
+  class C5 : NS1.C1
+  {
+    a:no, b:yes, c:no, d:yes, e:yes
+  }
+}
+

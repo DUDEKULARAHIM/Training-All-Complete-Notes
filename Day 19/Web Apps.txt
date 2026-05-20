@@ -1,0 +1,137 @@
+Web Apps
+--------
+I. Server-side (back-end) web apps: Request is sent to the web server for executing the code and also for sending and receiving data
+1) ASP.NET Core Empty
+2) ASP.NET Core Razor
+3) ASP.NET Core MVC
+II. Client-side (front-end) web apps: Request is sent to the web server only for sending and receiving data. Code is executed in the browser(client) itself
+1) Angular
+2) ReactJS
+3) Vue
+4) ASP.NET Core Blazor
+
+ASP.NET Core Empty Web App
+--------------------------
+1) Program.cs
+2) appsettings.json: Application settings like connection string
+3) Properties/launchsettings.json: Settings for running(launching) the project
+4) wwwroot folder: Contains static files, i.e., HTML,CSS,JS files
+
+CLI Commands
+------------
+* To create an ASP.NET Core Empty web app
+> cd C:\INTDE26DFSA001\Day 16
+> dotnet new web -o EmptyWebApp2
+* To create an ASP.NET Core Empty web app without https:
+> dotnet new web -o EmptyWebApp3 --no-https
+* To run the web app:
+> cd EmptyWebApp3
+> dotnet run
+* Press Ctrl+Click on the URL to open the browser
+* Press Ctrl+C to stop
+* To run the web app and open the browser too:
+> dotnet watch
+* Press Ctrl+R to restart
+
+Web Servers
+-----------
+1) Kestrel (default)
+2) MS IIS
+etc.
+
+Changing the URL(Endpoint)
+--------------------------
+1) Modify the URL in launchsettings.json
+2) Use the environment variable named 'ASPNETCORE_URLS'
+> setx ASPNETCORE_URLS http://localhost:5000
+* Restart the command prompt
+> cd C:\INTDE26DFSA001\Day 16\EmptyWebApp3
+> dotnet run --no-launch-profile
+3) Use the "--urls" command line argument
+> dotnet run --urls "http://localhost:4000"
+[OR]
+> dotnet watch --urls "http://localhost:4000"
+4) Set the URL in Program.cs:
+builder.WebHost.UseUrls("http://localhost:3000");
+5) Set the URL in appsettings.json:
+"Kestrel": {
+    "Endpoints": {
+      "http": {
+        "Url": "http://localhost:2000"
+      }
+    }
+  },
+
+Service Lifetime
+----------------
+1) Transient: A new object is created for every request
+2) Scoped: A new object is created and shared within the same request
+3) Singleton: Only one object is created which is used for all requests
+
+ASP.NET Core Razor Web App
+---------------------------
+* Pages folder contains Razor pages
+* A razor page (.cshtml) contains C# and HTML code
+* It also has a code-behind file (.cshtml.cs)
+* To create a new Razor web app:
+> dotnet new razor -o RazorWebApp --no-https --use-program-main
+
+ASP.NET Core MVC App
+--------------------
+1) Model: Data + Business Logic
+2) View: UI (HTML+CSS)
+3) Controller: A class containing actions(methods) which takes data from the model and displays in the views
+* To create a new MVC web app:
+> dotnet new mvc -o MvcApp 
+
+* To automatically generate views in a MVC app:
+> dotnet tool install --global dotnet-aspnet-codegenerator	[Only Once]
+> cd C:\INTDE26DFSA001\Day 17\EFEmployeeLibrary\EmployeeMvcApp
+> dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design
+> dotnet aspnet-codegenerator view Index List -outDir Views/Employee -m EFEmployeeLibrary.Models.Employee
+> dotnet aspnet-codegenerator view Details Details -outDir Views/Employee -m EFEmployeeLibrary.Models.Employee
+> dotnet aspnet-codegenerator view Create Create -outDir Views/Employee -m EFEmployeeLibrary.Models.Employee
+> dotnet aspnet-codegenerator view Edit Edit -outDir Views/Employee -m EFEmployeeLibrary.Models.Employee
+> dotnet aspnet-codegenerator view Delete Delete -outDir Views/Employee -m EFEmployeeLibrary.Models.Employee
+
+Asynchronous Programming
+------------------------
+1) Threading
+2) async and await
+
+> cd C:\INTDE26DFSA001\Day 17\EFInstituteLibrary\InstituteMvcApp
+> dotnet aspnet-codegenerator view Index List -outDir Views/Course -m EFInstituteLibrary.Models.Course
+> dotnet aspnet-codegenerator view Create Create -outDir Views/Course -m EFInstituteLibrary.Models.Course
+> dotnet aspnet-codegenerator view Details Details -outDir Views/Course -m EFInstituteLibrary.Models.Course
+> dotnet aspnet-codegenerator view Edit Edit -outDir Views/Course -m EFInstituteLibrary.Models.Course
+> dotnet aspnet-codegenerator view Delete Delete -outDir Views/Course -m EFInstituteLibrary.Models.Course
+
+> dotnet aspnet-codegenerator view Index List -outDir Views/Batch -m EFInstituteLibrary.Models.Batch
+> dotnet aspnet-codegenerator view Create Create -outDir Views/Batch -m EFInstituteLibrary.Models.Batch
+> dotnet aspnet-codegenerator view Details Details -outDir Views/Batch -m EFInstituteLibrary.Models.Batch 
+> dotnet aspnet-codegenerator view Edit Edit -outDir Views/Batch -m EFInstituteLibrary.Models.Batch 
+> dotnet aspnet-codegenerator view Delete Delete -outDir Views/Batch -m EFInstituteLibrary.Models.Batch 
+> dotnet aspnet-codegenerator view ByCourse List -outDir Views/Batch -m EFInstituteLibrary.Models.Batch 
+
+> dotnet aspnet-codegenerator view Index List -outDir Views/Student -m EFInstituteLibrary.Models.Student
+> dotnet aspnet-codegenerator view Create Create -outDir Views/Student -m EFInstituteLibrary.Models.Student
+> dotnet aspnet-codegenerator view Details Details -outDir Views/Student -m EFInstituteLibrary.Models.Student
+> dotnet aspnet-codegenerator view Edit Edit -outDir Views/Student -m EFInstituteLibrary.Models.Student
+> dotnet aspnet-codegenerator view Delete Delete -outDir Views/Student -m EFInstituteLibrary.Models.Student
+> dotnet aspnet-codegenerator view ByBatch List -outDir Views/Student -m EFInstituteLibrary.Models.Student
+
+> dotnet aspnet-codegenerator view Index List -outDir Views/Supplier -m EFPurchaseOrderLibrary.Models.Supplier
+> dotnet aspnet-codegenerator view Create Create -outDir Views/Supplier -m EFPurchaseOrderLibrary.Models.Supplier
+> dotnet aspnet-codegenerator view Details Details -outDir Views/Supplier -m EFPurchaseOrderLibrary.Models.Supplier
+> dotnet aspnet-codegenerator view Edit Edit -outDir Views/Supplier -m EFPurchaseOrderLibrary.Models.Supplier
+> dotnet aspnet-codegenerator view Delete Delete -outDir Views/Supplier -m EFPurchaseOrderLibrary.Models.Supplier
+
+> dotnet aspnet-codegenerator view Index List -outDir Views/Item -m EFPurchaseOrderLibrary.Models.Item
+> dotnet aspnet-codegenerator view Create Create -outDir Views/Item -m EFPurchaseOrderLibrary.Models.Item
+> dotnet aspnet-codegenerator view Details Details -outDir Views/Item -m EFPurchaseOrderLibrary.Models.Item
+> dotnet aspnet-codegenerator view Edit Edit -outDir Views/Item -m EFPurchaseOrderLibrary.Models.Item
+> dotnet aspnet-codegenerator view Delete Delete -outDir Views/Item -m EFPurchaseOrderLibrary.Models.Item
+
+
+
+

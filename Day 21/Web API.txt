@@ -1,0 +1,68 @@
+Web API
+=======
+* A Web API is a collection of HTTP methods which receive or send data in XML or JSON or any other format.
+* To execute a HTTP method in a Web API:
+1) URL
+2) HTTP method
+
+BaseUrl: https://jsonplaceholder.typicode.com/posts
+
+Method	URL			Request Header	Request Body		Response Code	Response Body
+------	---			--------------	------------		-------------	-------------
+GET	BaseUrl			     NA		    NA			200 (Ok)	All objects
+GET	BaseUrl/id		     NA		    NA			200		One object
+POST	BaseUrl			Content-Type	New object		201 (Created)	Inserted object
+PUT	BaseUrl/id		Content-Type	Edited object		200		Updated object
+DELETE	BaseUrl/id		     NA		    NA			200		Empty object
+
+Consuming a Web API
+-------------------
+1) Tools
+   - Fiddler
+   - Postman
+   - Swagger etc.
+2) Code
+   - JavaScript
+     - XMLHttpRequest
+     - fetch()
+   - C#
+     - HttpClient class
+       - GetFromJsonAsync()
+       - PostAsJsonAsync()
+       - PutAsJsonAsync()
+       - DeleteAsync()
+   - Java
+   - Python etc.
+	
+ASP.NET Core Web API
+--------------------
+1) Create an ASP.NET Core Web API project in VS Code
+[OR]
+Give this CLI command:
+> dotnet new webapi -o MyWebApi
+2) Open Program.cs and code:
+builder.Services.AddControllers();
+app.MapControllers();
+3) Add a new folder named 'Controllers' in the project folder
+4) Add an 'API Controller' in the Controllers folder
+5) Code the HTTP methods
+6) Run the project
+7) Press Ctrl+Click on the URL to open a browser
+8) Type api/ControllerName to call the HttpGet methods
+Example:
+api/Employee
+http://localhost:5144/api/Employee/101
+9) To test HTTP POST, PUT and DELETE methods, install the package 'Swashbuckle.AspNetCore'
+10) Open Program.cs and code:
+builder.Services.AddSwaggerGen();
+app.UseSwagger();
+app.UseSwaggerUI();
+11) Run the project and open the browser
+12) Type the following to open the Swagger UI:
+http://localhost:5144/swagger/index.html
+
+
+
+
+
+

@@ -1,0 +1,90 @@
+Web Apps
+--------
+I. Server-side (back-end) web apps: Request is sent to the web server for executing the code and also for sending and receiving data
+1) ASP.NET Core Empty
+2) ASP.NET Core Razor
+3) ASP.NET Core MVC
+II. Client-side (front-end) web apps: Request is sent to the web server only for sending and receiving data. Code is executed in the browser(client) itself
+1) Angular
+2) ReactJS
+3) Vue
+4) ASP.NET Core Blazor
+
+ASP.NET Core Empty Web App
+--------------------------
+1) Program.cs
+2) appsettings.json: Application settings like connection string
+3) Properties/launchsettings.json: Settings for running(launching) the project
+4) wwwroot folder: Contains static files, i.e., HTML,CSS,JS files
+
+CLI Commands
+------------
+* To create an ASP.NET Core Empty web app
+> cd C:\INTDE26DFSA001\Day 16
+> dotnet new web -o EmptyWebApp2
+* To create an ASP.NET Core Empty web app without https:
+> dotnet new web -o EmptyWebApp3 --no-https
+* To run the web app:
+> cd EmptyWebApp3
+> dotnet run
+* Press Ctrl+Click on the URL to open the browser
+* Press Ctrl+C to stop
+* To run the web app and open the browser too:
+> dotnet watch
+* Press Ctrl+R to restart
+
+Web Servers
+-----------
+1) Kestrel (default)
+2) MS IIS
+etc.
+
+Changing the URL(Endpoint)
+--------------------------
+1) Modify the URL in launchsettings.json
+2) Use the environment variable named 'ASPNETCORE_URLS'
+> setx ASPNETCORE_URLS http://localhost:5000
+* Restart the command prompt
+> cd C:\INTDE26DFSA001\Day 16\EmptyWebApp3
+> dotnet run --no-launch-profile
+3) Use the "--urls" command line argument
+> dotnet run --urls "http://localhost:4000"
+[OR]
+> dotnet watch --urls "http://localhost:4000"
+4) Set the URL in Program.cs:
+builder.WebHost.UseUrls("http://localhost:3000");
+5) Set the URL in appsettings.json:
+"Kestrel": {
+    "Endpoints": {
+      "http": {
+        "Url": "http://localhost:2000"
+      }
+    }
+  },
+
+ASP.NET Core Razor Web App
+---------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

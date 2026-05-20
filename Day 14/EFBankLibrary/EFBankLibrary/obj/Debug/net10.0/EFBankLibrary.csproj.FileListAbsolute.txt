@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\bin\Debug\net10.0\EFBankLibrary.deps.json
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\bin\Debug\net10.0\EFBankLibrary.runtimeconfig.json
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\bin\Debug\net10.0\EFBankLibrary.dll
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\bin\Debug\net10.0\EFBankLibrary.pdb
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.csproj.AssemblyReference.cache
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.dll
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\refint\EFBankLibrary.dll
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.pdb
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\EFBankLibrary.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 13\EFBankLibrary\EFBankLibrary\obj\Debug\net10.0\ref\EFBankLibrary.dll

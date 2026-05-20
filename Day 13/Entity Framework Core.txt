@@ -1,0 +1,43 @@
+Disadvantages of ADO.NET
+------------------------
+- Model classes should be manually coded
+- Developer must know SQL
+- SQL statements are given as a string, hence no intellisense 
+- Any errors in SQL statements will be known only during runtime
+- Too many classes
+- More lines of code
+
+Entity Framework
+----------------
+* EF is based on Object Relation Mapping(ORM) framework, where every table(relation) in the database is mapped to a class(object) in the .NET project
++ No need to create the model classes manually
++ No need to know SQL; developers can use LINQ
++ Intellisense is available for table names and column names
++ Any errors will be know during compile time itself
++ Only one 'Context' class is used to work with a database
++ Takes only few lines of code
++ There are 2 approaches in EF:
+1) Database first approach: Database and tables are already available; EF will generate the model classes and the context class automatically
+2) Code first approach: There is no database or tables. Developer has to manually code the model classes and the context class. EF will generate the database and the tables automatically. This is recommended in Agile model
+
+Database First Approach
+-----------------------
+1) Create a .NET project (example: Class Library)
+2) Install the following packages:
+   - Microsoft.EntityFrameworkCore.Tools
+   - Microsoft.EntityFrameworkCore.SqlServer
+3) Open a terminal and type:
+> cd EFEmployeeLibrary
+> dotnet tool install --global dotnet-ef	[Only for the first project]
+> dotnet ef dbcontext scaffold "data source=LTIN719146\SQLEXPRESS; database=CTSDB; integrated security=true; trust server certificate=true" Microsoft.EntityFrameworkCore.SqlServer -o Models -t Employee
+
+Bank Database
+-------------
+dotnet ef dbcontext scaffold "data source=LTIN719146\SQLEXPRESS; database=CTSBankDB; integrated security=true; trust server certificate=true" Microsoft.EntityFrameworkCore.SqlServer -o Models --use-database-names -t SBAccount -t SBTransaction
+
+
+
+
+
+
+

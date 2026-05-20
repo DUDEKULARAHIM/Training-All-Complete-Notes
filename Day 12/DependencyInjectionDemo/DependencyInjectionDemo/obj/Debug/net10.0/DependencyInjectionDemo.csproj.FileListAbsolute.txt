@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\bin\Debug\net10.0\DependencyInjectionDemo.exe
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\bin\Debug\net10.0\DependencyInjectionDemo.deps.json
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\bin\Debug\net10.0\DependencyInjectionDemo.runtimeconfig.json
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\bin\Debug\net10.0\DependencyInjectionDemo.dll
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\bin\Debug\net10.0\DependencyInjectionDemo.pdb
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.dll
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\refint\DependencyInjectionDemo.dll
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.pdb
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\DependencyInjectionDemo.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 12\DependencyInjectionDemo\DependencyInjectionDemo\obj\Debug\net10.0\ref\DependencyInjectionDemo.dll

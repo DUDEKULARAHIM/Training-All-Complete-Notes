@@ -1,0 +1,44 @@
+@model IEnumerable<PurchaseOrderMvcApp.Models.POMaster>
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>BySupplier</title>
+</head>
+<body>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PONo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PODate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SuplNo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.PONo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PODate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SuplNo)
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+<a asp-action="Index">Back to List</a>
+</body>
+</html>

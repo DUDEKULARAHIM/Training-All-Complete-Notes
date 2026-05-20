@@ -1,0 +1,134 @@
+DotNet (versionsof.net)
+======
+1) DotNet Framework: Apps will work ONLY on Windows
+   -v1.0: 2002
+   -v2.0: 2005
+   -v3.0: 2006
+   -v3.5: 2008
+   -v4.0: 2010
+   -v4.5: 2012
+   -v4.6: 2014
+   -v4.7: 2016
+   -v4.8: 2019
+2) DotNet Core: Apps will work on ANY OS, including Windows, macOS, Linux etc.
+   -v1.0: 2016
+   -v2.0: 2017
+   -v3.0: 2018
+   -v3.1: 2019
+3) DotNet
+   -v5.0: 2020
+   -v6.0: 2021
+   -v7.0: 2022
+   -v8.0: 2023
+   -v9.0: 2024
+   -v10.0: Nov, 2025
+   -v11.0: Nov, 2026
+
+Integrated Development Environment (IDEs)
+----------------------------------
+1) Visual Studio 2026
+   - Many GBs
+   - Primarily meant for only DotNet
+2) Visual Studio Code
+   - Less than 500 MB
+   - Lightweight and fast
+   - Supports any technology (DotNet, Java, Python, NodeJs, Angular etc)
+
+DotNet Project
+--------------
+Solution: .sln or .slnx
+|- Project(s): .csproj or .vbproj
+   |- Files
+
+Creating a DotNet Project
+-------------------------
+1) Open VS Code
+2) Close any open folder
+3) Click on 'Explorer' in the activity bar
+4) Click on 'Create .NET Project' button
+5) Select a template (example: Console App)
+6) Select a folder where you want to create the project
+7) Type a project name
+8) Select a solution file (example: .slnx)
+
+Running the Project
+-------------------
+1) In VS Code, click on the 'Run project' button
+[OR]
+1) Open a Terminal (Terminal menu -> New Terminal)
+2) Navigate to the folder containing the project file:
+> CD ConsoleApp1
+3) Run the project:
+> dotnet run
+
+DotNet Command Line Interface(CLI)
+-----------------------------
+1) Check if dotnet is installed:
+> dotnet
+2) To check the version:
+> dotnet --version
+3) To see the list of SDKs installed:
+> dotnet --list-sdks
+4) To see the complete information:
+> dotnet --info
+
+Creating Console App using CLI
+------------------------------
+1) Navigate to the folder where you want to create the project:
+> CD C:\Users\2478819\Documents\Notes by SN Rao\Day 03
+2) To create a new console app:
+> dotnet new console --output ConsoleApp2
+3) To create a new console app without top-level statement:
+> dotnet new console -o ConsoleApp3 --use-program-main
+
+Single File Project (New in DotNet 10)
+-------------------
+1) Create a new folder
+2) Open the folder in VS Code
+3) Click on 'New File' button in Explorer
+4) Type a filename (example: Program.cs)
+5) Open a terminal or command prompt
+6) Run the file:
+> dotnet run Program.cs
+7) To convert it to a project:
+> dotnet project convert Program.cs -o MyProj1
+
+Creating Solution in CLI  
+------------------------
+1) Create a new folder (example: MySolution)
+2) Navigate to the folder:
+> cd C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution
+3) Create a new solution:
+> dotnet new sln
+4) Create a project:
+> dotnet new console -o MyConsoleApp --use-program-main
+5) Add the project to the solution:
+> dotnet sln add MyConsoleApp/MyConsoleApp.csproj
+
+Creating Class Library Project in CLI
+-------------------------------------
+> cd C:\Users\2478819\Documents\Notes by SN Rao\Day 04
+> dotnet new classlib -o MyClassLib
+> dotnet new console -o MyConApp
+> dotnet add MyConApp/MyConApp.csproj reference MyClassLib/MyClassLib.csproj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+1) Create a table named 'Product' with the following columns:
+- ProductId
+- ProductName
+- Category
+- Price
+2) Create a class library project named 'ProductLibrary'
+3) Add 2 classes named 'Product' and 'ProductException'
+4) Add the following interface:
+public interface IProductRepository
+{
+  void AddProduct(Product product);
+  void UpdateProduct(int pid, Product product);
+  void DeleteProduct(int pid);
+  Product GetProduct(int pid);
+  List<Product> GetAllProducts();
+  List<Product> GetProductsByCategory(string category);
+}
+5) Implement the interface in a class named 'ADOProductRepository' using ADO.NET
+6) Add a menu-driven Console App to the solution, which uses the above library

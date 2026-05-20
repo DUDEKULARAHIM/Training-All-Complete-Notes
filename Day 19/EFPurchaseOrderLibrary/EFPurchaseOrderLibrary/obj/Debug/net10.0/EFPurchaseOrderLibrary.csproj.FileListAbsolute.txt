@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\bin\Debug\net10.0\EFPurchaseOrderLibrary.deps.json
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\bin\Debug\net10.0\EFPurchaseOrderLibrary.runtimeconfig.json
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\bin\Debug\net10.0\EFPurchaseOrderLibrary.dll
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\bin\Debug\net10.0\EFPurchaseOrderLibrary.pdb
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.csproj.AssemblyReference.cache
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.dll
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\refint\EFPurchaseOrderLibrary.dll
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.pdb
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\EFPurchaseOrderLibrary.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 19\EFPurchaseOrderLibrary\EFPurchaseOrderLibrary\obj\Debug\net10.0\ref\EFPurchaseOrderLibrary.dll

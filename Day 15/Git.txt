@@ -1,0 +1,170 @@
+Git
+===
+* Git is a version control/source control software.
++ Multiple developers can collaborate with the same code base.
++ Automatically creates version for every change in the code.
++ Maintains the history (developer name, date and time etc)
++ Safe place to store the code
+
+Types of Version Control
+------------------------
+1) Centralised: There is only one remote repository
+- Visual Source Safe(VSS)
+- Subversion(SVN)
+- Team Foundation Version Control(TFVC)
+2) Distributed: There are 2 repos: remote repo and local repo
+- Git
+- IBM Mercurial
+
+Git CLI
+-------
+* To check if Git is installed:
+> git
+* To see the version:
+> git --version
+[OR]
+> git -v
+* To check the user name:
+> git config --global user.name
+* To configure the user name:
+> git config --global user.name "S.N.Rao"
+* To check the email:
+> git config --global user.email
+* To configure the email:
+> git config --global user.email "snrao71@gmail.com"
+
+* To create a local Git repo:
+> cd C:\INTDE26DFSA001\Day 15\GitProj1
+> git init
+* To check the status of the repo:
+> git status
+
+* Save a file to the repo
+> git status
+* To add the file to the repo(staging):
+> git add Program.cs
+> git status
+* To commit the file to the repo:
+> git commit -m "C# Console App created"
+> git status
+* To see the history:
+> git log
+* Make some changes to the file, save and close
+> git status
+* To undo the changes:
+> git restore Program.cs
+> git status
+* Open the file and view
+
+* To see the list of branches:
+> git branch
+* To create a branch:
+> git branch branch1
+> git branch
+* To work with a specific branch:
+> git checkout branch1
+> git branch
+* Open the file, make some changes, save and close
+> git checout master
+* Open the file, view and close it
+> git checkout branch1
+> git add Program.cs
+> git commit -m "Added another line"
+> git status
+> git checkout master
+* Open the file and view
+* To view the details of all the branches:
+> git branch -vv
+* To merge the changes to master:
+> git checkout master
+> git merge branch1
+* Open the file and view
+* To delete a branch:
+> git branch --delete branch1
+> git branch
+
+* To ignore certain files in the repo, create a file named '.gitignore'
+> git add .gitignore
+> git commit -m "Added .gitignore file"
+
+Git Remote Repos
+----------------
+1) GitHub
+2) GitLab
+etc.
+
+GitHub
+------
+1) Open github.com
+2) Sign up and sign in
+3) Click on the New repository button
+4) Type a name for the repo
+5) Optionally type a description
+6) Select 'Private' for visibility
+7) Optionally add README file, .gitignore file and license details
+8) Click on 'Create Repository' button
+
+* To push the local repo to the remote GitHub repo:
+> git remote add origin https://github.com/snrao1971/MyGitPrj1.git
+> git branch -M main
+> git push -u origin master
+* Refresh the web page
+
+Pulling Changes from Remote Repo
+--------------------------------
+1) Edit any file in the GitHub repo
+2) Click on 'Commit Changes' button
+3) Type a message and click on 'Commit Changes' button
+4) To pull the changes from remote repo to local repo:
+> git pull
+
+Pushing Changes to Remote Repo
+-----------------------------
+1) Edit any file in the local repo
+2) Add and commit:
+> git add Program.cs
+> git commit -m "Added 4th line"
+3) To push the changes from local repo to remote repo:
+> git push
+4) Refresh the web page
+
+Collaborating with Team Members
+-------------------------------
+1) Open the GitHub repo
+2) Click on 'Settings' tab
+3) Click on 'Collaborators'
+4) Click on 'Add People' button
+5) Type the GitHub id of a team member
+6) Add the member
+* An invitation email is sent to the member
+
+Cloning the GitHub Repo
+-----------------------
+1) Accept the invitation
+2) Clone the remote repo:
+> git clone https://github.com/snrao1971/MyGitPrj1.git
+
+Git in VS Code
+--------------
+1) Open a project folder in VS Code
+2) Click on 'Source Control' in activity bar
+3) Click on 'Initialise Repository' button
+4) Optionally stage the required files
+5) Type a message
+6) Click on 'Commit' button
+7) Click on 'Publish Branch' button
+8) Sign into GitHub
+9) Select Private or Public repo
+
+
+
+
+
+
+
+
+
+
+
+
+

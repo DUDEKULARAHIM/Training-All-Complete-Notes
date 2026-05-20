@@ -1,0 +1,27 @@
+﻿@page
+@using EFEmployeeLibrary.Models
+@model EmployeeRazorApp.Pages.Employees.IndexModel
+@{
+}
+<a href="/Employees/Create">Create New Employee</a>
+<h2>List of Employees</h2>
+<table border="1" class="table table-striped">
+    <thead>
+        <tr>
+            <th>Emp Id</th> <th>Name</th> <th>Salary</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach(Employee emp in Model.employees)
+        {
+            <tr>
+                <td>@emp.EmpId</td>
+                <td>@emp.EmpName</td>
+                <td>@emp.Salary</td>
+                <td><a href="/Employees/Details/@emp.EmpId">Details</a></td>
+                <td><a href="/Employees/Edit/@emp.EmpId">Edit</a></td>
+                <td><a href="/Employees/Delete/@emp.EmpId">Delete</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

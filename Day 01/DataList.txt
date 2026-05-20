@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>HTML Data List</title>
+  </head>
+  <body>
+    <form>
+      <datalist id="cities">
+        <option value="MAA">Chennai</option>
+        <option value="HYD">Hyderabad</option>
+        <option value="DEL">New Delhi</option>
+        <option value="BLR">Bengaluru</option>
+      </datalist>
+      <label for="fromCity"> From City: </label>
+      <input list="cities" id="fromCity" /> <br />
+      <label for="toCity">To City: </label>
+      <input list="cities" id="toCity" /> <br />    
+    </form> 
+  </body>
+</html>

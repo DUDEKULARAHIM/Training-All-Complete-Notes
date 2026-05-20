@@ -1,0 +1,11 @@
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\bin\Debug\net10.0\MyLibrary.deps.json
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\bin\Debug\net10.0\MyLibrary.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\bin\Debug\net10.0\MyLibrary.pdb
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\MyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\MyLibrary.AssemblyInfoInputs.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\MyLibrary.AssemblyInfo.cs
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\MyLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\MyLibrary.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\refint\MyLibrary.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\MyLibrary.pdb
+C:\Users\2478819\Documents\Notes by SN Rao\Day 04\MyLibrary\MyLibrary\obj\Debug\net10.0\ref\MyLibrary.dll

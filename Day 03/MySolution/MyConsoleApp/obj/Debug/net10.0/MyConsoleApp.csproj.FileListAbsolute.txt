@@ -1,0 +1,14 @@
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.exe
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.deps.json
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.runtimeconfig.json
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\bin\Debug\net10.0\MyConsoleApp.pdb
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.AssemblyInfoInputs.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.AssemblyInfo.cs
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\refint\MyConsoleApp.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.pdb
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\MyConsoleApp.genruntimeconfig.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 03\MySolution\MyConsoleApp\obj\Debug\net10.0\ref\MyConsoleApp.dll

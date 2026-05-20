@@ -1,0 +1,45 @@
+@model EFPurchaseOrderLibrary.Models.Supplier
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Edit</title>
+</head>
+<body>
+
+<h4>Supplier</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="SuplNo" class="control-label"></label>
+                <input asp-for="SuplNo" class="form-control" />
+                <span asp-validation-for="SuplNo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SuplName" class="control-label"></label>
+                <input asp-for="SuplName" class="form-control" />
+                <span asp-validation-for="SuplName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SuplAddress" class="control-label"></label>
+                <input asp-for="SuplAddress" class="form-control" />
+                <span asp-validation-for="SuplAddress" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+</body>
+</html>

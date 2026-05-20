@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\bin\Debug\net10.0\SingletonDemo.exe
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\bin\Debug\net10.0\SingletonDemo.deps.json
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\bin\Debug\net10.0\SingletonDemo.runtimeconfig.json
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\bin\Debug\net10.0\SingletonDemo.dll
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\bin\Debug\net10.0\SingletonDemo.pdb
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.dll
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\refint\SingletonDemo.dll
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.pdb
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\SingletonDemo.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 12\SingletonDemo\SingletonDemo\obj\Debug\net10.0\ref\SingletonDemo.dll

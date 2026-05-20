@@ -1,0 +1,23 @@
+USE CTSDB
+
+CREATE FUNCTION Factorial(@NUM INT) RETURNS BIGINT
+AS
+BEGIN
+    DECLARE @I INT, @FACT BIGINT
+    SET @I=1
+    SET @FACT=1
+    WHILE @I <= @NUM
+    BEGIN
+        SET @FACT = @FACT * @I
+        SET @I = @I + 1
+    END
+    RETURN @FACT
+END
+
+SELECT dbo.Factorial(5)
+
+CREATE FUNCTION Get_Emp_Details(@EID INT) RETURNS TABLE
+AS
+    RETURN (SELECT * FROM Employee WHERE EmpId = @EID)
+
+SELECT * FROM dbo.Get_Emp_Details(105)

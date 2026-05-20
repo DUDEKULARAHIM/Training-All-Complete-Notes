@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../Day 08/EmployeeLibrary/EmployeeApp/EmployeeApp.csproj" />
+  <Project Path="EFEmployeeLibrary/EFEmployeeLibrary.csproj" />
+</Solution>

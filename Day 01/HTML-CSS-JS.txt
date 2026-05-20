@@ -1,0 +1,57 @@
+Software Apps
+-------------
+1) Console apps: 1970s, 1980s
+2) Windows apps: 1990s
+3) Web apps: 2000s
+4) Mobile apps: 2010s
+5) Cloud apps: 2010s
+6) Containerised apps: Late 2010s
+7) AI apps: 2020s
+
+Web Apps
+--------
+I. Server-side web apps
+1) JSP
+2) ASP
+3) PHP
+4) NodeJS
+5) Python
+II. Client-side(frontend) web apps
+1) Angular
+2) ReactJS
+3) Vue
+4) Blazor
+
+Server-side Technologies
+------------------------
+1) Java
+2) DotNet
+3) JavaScript
+4) Python
+
+Client-side Technologies
+------------------------
+1) HTML
+2) CSS
+3) JavaScript
+
+HTML
+----
+* Basic tags
+H1 to H6, P, DIV, SPAN, B, I, U, BR, IMG
+* Lists
+UL, OL, DL
+* Tables
+TABLE, THEAD, TBODY, TR, TH, TD
+* Links
+A
+* Forms
+LABEL, INPUT, BUTTON, SELECT, OPTION
+* Audio and Video
+AUDIO, VIDEO  
+* Graphics
+Canvas, SVG
+* Web storage
+LocalStorage, SessionStorage, Cookies
+
+

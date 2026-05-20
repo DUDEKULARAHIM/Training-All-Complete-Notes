@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\bin\Debug\net10.0\AbstractFactoryDemo.exe
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\bin\Debug\net10.0\AbstractFactoryDemo.deps.json
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\bin\Debug\net10.0\AbstractFactoryDemo.runtimeconfig.json
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\bin\Debug\net10.0\AbstractFactoryDemo.dll
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\bin\Debug\net10.0\AbstractFactoryDemo.pdb
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.dll
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\refint\AbstractFactoryDemo.dll
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.pdb
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\AbstractFactoryDemo.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 13\AbstractFactoryDemo\obj\Debug\net10.0\ref\AbstractFactoryDemo.dll

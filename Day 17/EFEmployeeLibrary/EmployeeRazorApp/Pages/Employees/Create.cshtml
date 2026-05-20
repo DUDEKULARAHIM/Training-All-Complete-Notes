@@ -1,0 +1,16 @@
+﻿@page
+@using EFEmployeeLibrary.Models
+@model EmployeeRazorApp.Pages.Employees.CreateModel
+@{
+}
+<h2>Employee Form</h2>
+<form method="POST">
+    <label for="txtEId">Emp Id: </label>
+    <input type="text" required id="txtEId" pattern="\d{3}" placeholder="Enter 3-digit emp id" asp-for="Employee.EmpId" />
+    <br />  <label for="txtEName">Name: </label>
+    <input type="text" required id="txtEName" placeholder="Enter emp name" asp-for="Employee.EmpName" />
+    <br />  <label for="txtSal">Salary: </label>
+    <input type="number" id="txtSal" placeholder="Enter salary" asp-for="Employee.Salary" /> <br />
+    <input type="submit" value="Save" />
+</form>
+<a href="/Employees/Index">Back to list</a>

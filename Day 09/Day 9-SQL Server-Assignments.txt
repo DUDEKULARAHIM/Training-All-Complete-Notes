@@ -1,0 +1,56 @@
+1) Create a database named 'CTSInstituteDB' with the following tables:
+- Course table
+  - CourseId(PK)
+  - CourseTitle
+  - Duration
+- Batch table
+  - BatchId(PK)
+  - CourseId(FK)
+  - StartDate
+  - EndDate
+- Student table
+  - RollNo(PK)
+  - StudentName
+  - BatchId(FK)
+  - TotalFee
+
+2) Create a database named 'CTSPurchaseOrderDB' with the following tables:
+- Item table
+  - ItemCode(PK)
+  - ItemDescription
+  - ItemRate
+- Supplier table
+  - SuplNo(PK)
+  - SuplName
+  - SuplAddress
+- POMaster table
+  - PONo(PK)
+  - PODate
+  - SuplNO(FK)
+- PODetail table
+  - PONO(PK)(FK)
+  - ItemCode(PK)(FK)
+  - Quantity
+
+3) Create a database named 'CTSAirlinesDB' with the following tables:
+- Flight table
+  - FlightNo(PK)
+  - FromCity
+  - ToCity
+  - TotalSeats
+- FlightSchedule table
+  - FlightNo(PK)(FK)
+  - FlightDate(PK)
+  - DepartTime
+  - ArriveTime
+- Reservation table
+  - PNR(PK)
+  - FlightNo(FK)
+  - FlightDate(FK)
+  - ReservationDate
+- Passenger table
+  - PNR(PK)(FK)
+  - PassengerNo(PK)
+  - PassengerName
+  - Gender
+  - Age

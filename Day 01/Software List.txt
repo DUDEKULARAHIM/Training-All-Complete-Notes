@@ -1,0 +1,9 @@
+Software List
+-------------
+1) Visual Studio Code
+2) Git
+3) SQL Server 2025 Express
+4) DotNet SDK 10
+5) Docker (?)
+6) NodeJS (Apr 21st)
+7) Azure Subscription (May)

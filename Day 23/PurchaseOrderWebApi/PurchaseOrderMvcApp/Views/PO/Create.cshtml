@@ -1,0 +1,47 @@
+@using PurchaseOrderMvcApp.Helpers
+@model PurchaseOrderMvcApp.Models.POMaster
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Create</title>
+</head>
+<body>
+
+<h4>POMaster</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="PONo" class="control-label"></label>
+                <input asp-for="PONo" class="form-control" />
+                <span asp-validation-for="PONo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PODate" class="control-label"></label>
+                <input asp-for="PODate" class="form-control" />
+                <span asp-validation-for="PODate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SuplNo" class="control-label"></label>
+                <!--<input asp-for="SuplNo" class="form-control" />-->
+                @Html.DropDownListFor(model => model.SuplNo, await POHelper.GetSuplNos(), "Select", new { @class = "form-control"} )
+                <span asp-validation-for="SuplNo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+</body>
+</html>

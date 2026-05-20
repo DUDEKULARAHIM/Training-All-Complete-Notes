@@ -1,0 +1,29 @@
+USE CTSDB
+
+ALTER TABLE Employee ADD DeptNo INT
+
+CREATE TABLE Department (
+    DeptNo INT PRIMARY KEY,
+    DeptName VARCHAR(20) NOT NULL,
+    DeptLocation VARCHAR(15)
+)
+
+ALTER TABLE Employee ADD CONSTRAINT Emp_FK FOREIGN KEY (DEPTNO) REFERENCES Department
+
+ALTER TABLE Department ADD CONSTRAINT Dno_CHK CHECK (DeptNo IN (10,20,30,40))
+
+INSERT INTO Department VALUES(50, 'Sales', 'Navalur')   -- Error
+
+ALTER TABLE Department NOCHECK CONSTRAINT Dno_CHK
+
+INSERT INTO Department VALUES(50, 'Sales', 'Navalur')   -- NO Error
+
+ALTER TABLE Department CHECK CONSTRAINT Dno_CHK
+
+INSERT INTO Department VALUES(60, 'Marketing', 'Padur') -- Error
+
+ALTER TABLE Department ALTER COLUMN DeptName VARCHAR(30)
+
+ALTER TABLE Department DROP COLUMN DeptLocation
+
+ALTER TABLE Employee DROP CONSTRAINT Emp_FK

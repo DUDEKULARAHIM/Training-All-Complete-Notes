@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Canvas</title>
+<script>
+    function drawRectangle() {
+      var canvas1 = document.getElementById("canvas1");
+      var ctx = canvas1.getContext("2d");
+      ctx.fillStyle = "#FF0000";
+      ctx.fillRect(0, 0, 400, 200);
+    }
+</script>
+</head>
+<body>
+<h2>HTML 5 Canvas</h2>
+<canvas id="canvas1" height="300" width="60"></canvas> <br />
+<button onclick="drawRectangle()">Draw Rectangle</button>
+</body>
+</html>
+
+ 

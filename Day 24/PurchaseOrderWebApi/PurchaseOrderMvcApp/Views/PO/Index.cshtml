@@ -1,0 +1,53 @@
+@model IEnumerable<PurchaseOrderMvcApp.Models.POMaster>
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+</head>
+<body>
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PONo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PODate)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SuplNo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.PONo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PODate)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SuplNo)
+            </td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { pono = item.PONo }) |
+                @Html.ActionLink("Details", "Details", new { pono = item.PONo }) |
+                @Html.ActionLink("Delete", "Delete", new { pono = item.PONo }) |
+                @Html.ActionLink("By Supplier", "BySupplier", new { sno=item.SuplNo }) |
+                @Html.ActionLink("P.O.Details", "DetailIndex", new { pono = item.PONo })
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<script>
+	  function saveName() {
+	    var name = document.getElementById("empname").value;
+        sessionStorage.setItem("name", name);
+	  }
+	  function showName() {
+	    var name = sessionStorage.getItem("name");
+	    alert(name);
+	  }
+	  function savePassword() {
+	    var savePwd = document.getElementById("savePwd").checked;
+	    if (savePwd) {
+	      var pwd = document.getElementById("pwd").value;
+	      localStorage.setItem("password", pwd);
+	    }
+	    else {
+	      localStorage.removeItem("password");
+	    }
+	  }
+	</script>
+  </head>
+  <body>
+	<form>
+	  <label for="empname">Name: </label>
+   	  <input type="text" id="empname" /> <br />
+	  <label for="pwd">Password: </label>
+	  <input type="password" id="pwd" /> <br />
+	  <label for="savePwd">Remember me</label>
+	  <input type="checkbox" id="savePwd" oninput="savePassword()" /> <br />
+      <input type="button" value="Save" onclick="saveName()" />
+	  <input type="button" value="Show" onclick="showName()" />
+  </body>
+</html>

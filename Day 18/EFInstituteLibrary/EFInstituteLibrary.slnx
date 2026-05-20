@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EFInstituteLibrary/EFInstituteLibrary.csproj" />
+  <Project Path="InstituteMvcApp/InstituteMvcApp.csproj" />
+</Solution>

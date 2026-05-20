@@ -1,0 +1,32 @@
+USE CTSDB
+
+ALTER TABLE EMPLOYEE ADD EMAILID VARCHAR(30) UNIQUE -- error
+
+ALTER TABLE EMPLOYEE ALTER COLUMN Salary MONEY NOT NULL
+
+CREATE DATABASE CTSInstituteDB
+
+USE CTSInstituteDB
+
+CREATE TABLE Course(
+    CourseId INT PRIMARY KEY,
+    CourseTitle VARCHAR(100) NOT NULL,
+    Duration INT
+)
+ 
+CREATE TABLE Batch(
+    BatchId INT PRIMARY KEY,
+    CourseId INT,
+    StartDate DATE,
+    EndDate DATE,
+    FOREIGN KEY (CourseId) REFERENCES Course(CourseId)
+)
+ 
+CREATE TABLE Student(
+    RollNo INT PRIMARY KEY,
+    StudentName VARCHAR(100) NOT NULL,
+    BatchId INT,
+    TotalFee DECIMAL(10,2),
+    FOREIGN KEY(BatchId) REFERENCES Batch(BatchId)
+)
+

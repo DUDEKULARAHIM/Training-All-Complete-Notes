@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function jsArray() {
+                //var names = new Array();    // Dynamic array
+                //[OR]
+                var numbers = [];
+                do {
+                    var num = parseInt(prompt("Enter a number(0 to quit): "));
+                    if (num == 0)
+                        break;
+                    else
+                        numbers.push(num);
+                } while(true);
+                for(i in numbers)
+                    console.log(numbers[i]);
+                var snum = parseInt(prompt("Enter a number to search: "));
+                var position = numbers.indexOf(snum);
+                if (position >= 0)
+                    console.log("Number found in position " + position);
+                else
+                    console.log("Number not found in the array");
+                numbers.sort();
+                console.log("Numbers in ascending order...");
+                for(i in numbers)
+                    console.log(numbers[i]);
+                numbers.reverse();
+                console.log("Numbers in descending order...");
+                for(i in numbers)
+                    console.log(numbers[i]);
+                var names = [ 'Ramesh', 'Usha', "Suresh", 'Devi' ];
+            }
+        </script>
+    </head>
+    <body onload="jsArray()">
+    </body>
+</html>

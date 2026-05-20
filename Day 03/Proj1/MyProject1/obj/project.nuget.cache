@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "GDalAhzSAyE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\2478819\\Documents\\Notes by SN Rao\\Day 03\\Proj1\\MyProject1\\Program.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\2478819\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.2\\microsoft.dotnet.ilcompiler.10.0.2.nupkg.sha512",
+    "C:\\Users\\2478819\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.2\\microsoft.net.illink.tasks.10.0.2.nupkg.sha512",
+    "C:\\Users\\2478819\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.2\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

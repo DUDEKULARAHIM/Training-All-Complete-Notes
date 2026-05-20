@@ -1,0 +1,13 @@
+﻿@page "{eid}"
+@model EmployeeRazorApp.Pages.Employees.DeleteModel
+@{
+}
+<h2>Employee Details</h2>
+Emp Id: @Model.Employee.EmpId <br />
+Name: @Model.Employee.EmpName <br />
+Salary: @Model.Employee.Salary <br />
+<form method="POST">
+    <input type="submit" class="btn btn-danger" value="Delete" />
+</form>
+<br />
+<a href="/Employees/Index">Back to list</a>

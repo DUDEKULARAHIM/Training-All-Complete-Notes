@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function jsArrays() {
+                var numbers = new Array(5);
+                for(var i=0; i<5; i++) {
+                    numbers[i] = parseInt(prompt("Enter a number:  "));
+                }
+                console.log("Numbers in the array...");
+                /*for(var i=0; i<5; i++) {
+                    console.log(numbers[i]);
+                }*/
+                for(var num in numbers) {
+                    console.log(numbers[num]);
+                }
+                numbers.forEach(function(num) {
+                    console.log(num);
+                });
+            }
+        </script>
+    </head>
+    <body onload="jsArrays()">
+
+    </body>
+</html>

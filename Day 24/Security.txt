@@ -1,0 +1,36 @@
+Security
+--------
+1) Authentication: Check if the user exists and the password matches
+2) Authorisation: Check if the user has permission or rights to do an action
+
+Security in ASP.NET Core
+------------------------
+1) Create an ASP.NET Core MVC project using Individual authentication:
+> cd "C:\INTDE26DFSA001\Day 24"
+> dotnet new mvc -o SecuredMvcApp -au Individual --no-https
+2) Install the package 'Microsoft.EntityFrameworkCore.SqlServer'
+3) In Program.cs, replace 'UseSqlLite' with 'UseSqlServer'
+4) In appsettings.json, replace the connection string with a SQL Server connection string; use a database name like 'SecuredMvcAppDB'
+5) Open terminal:
+> dotnet ef migrations add Initial
+> dotnet ef database update
+6) Run the project
+7) Click on 'Register' link
+8) Register some users
+NOTE: The user details are stored in a table named 'AspNetUsers'
+9) Apply [Authorize] attribute to an action method or a controller
+
+Role-Based Authorization
+------------------------
+1) Insert Role Ids and role names in AspNetRoles table
+2) Insert User Ids and role Ids in AspNetUserRoles table
+3) Apply [Authorize(Roles="RoleName")] attribute to an action or controller
+4) In Program.cs, add:
+    .AddRoles<IdentityRole>()
+
+
+
+
+
+
+

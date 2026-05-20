@@ -1,0 +1,23 @@
+SOLID Principles
+----------------
+* SOLID principles are the guidelines to be followed while developing a software using any OOP language.
+1) Single responsibility
+* A class should be handling only ONE work
+2) Open/close
+* A class should be open to inheritance but closed to changes
+3) Liskov substitution
+* Objects of superclass should be replaceable with objects of subclass
+Shape shape;
+shape = new Circle();
+shape = new Rectangle();
+4) Interface segregation
+* Classes should not be forced to implement interfaces that they do not use
+ICourseRepo
+IBatchRepo
+IStudentRepo
+class CourseRepo : ICourseRepo {}
+class BatchRepo : IBatchRepo {}
+class StudentRepo : IStudentRepo {}
+IInstituteRepo X
+5) Dependency Inversion
+* Abstractions should not depend on details; details should depend on abstraction

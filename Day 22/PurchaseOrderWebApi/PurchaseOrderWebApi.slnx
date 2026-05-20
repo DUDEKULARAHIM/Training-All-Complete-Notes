@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EFPurchaseOrderLibrary/EFPurchaseOrderLibrary.csproj" />
+  <Project Path="PurchaseOrderMvcApp/PurchaseOrderMvcApp.csproj" />
+  <Project Path="PurchaseOrderWebApi/PurchaseOrderWebApi.csproj" />
+</Solution>

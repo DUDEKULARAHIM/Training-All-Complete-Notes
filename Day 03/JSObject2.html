@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="Employee.js"></script>
+        <script>
+            
+           function jsObject() {
+                var emp = new Employee(101, "Ramesh", 35000);
+                emp.increment(2000);
+                for(p in emp) {
+                    document.write("<BR/>" + p + ": " + emp[p]);
+                }
+                var emp2 = new Employee(102, "Devi", 36000);
+                for(p in emp2) {
+                    document.writeln("<BR/>" + p + ": " + emp2[p]);
+                }
+            }
+        </script>
+    </head>
+    <body onload="jsObject()"></body>
+</html>

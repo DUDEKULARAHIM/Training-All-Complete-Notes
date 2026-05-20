@@ -1,0 +1,24 @@
+1) Create the solution and projects:
+md "Health Care Management using DotNet Full Stack"
+cd "Health Care Management using DotNet Full Stack"
+dotnet new sln
+dotnet new classlib -o "MediRecordsLibrary"
+dotnet sln add MediRecordsLibrary\MediRecordsLibrary.csproj
+dotnet new webapi -o "MediRecordsWebApi" --no-https --use-controllers
+dotnet sln add MediRecordsWebApi\MediRecordsWebApi.csproj
+dotnet new mvc -o "MediRecordsMvcApp" --no-https -au Individual
+dotnet sln add MediRecordsMvcApp\MediRecordsMvcApp.csproj
+2) Open in VS and install the packages:
+- Class Library
+  - Microsoft.EntityFrameworkCore.Tools
+  - Microsoft.EntityFrameworkCore.SqlServer
+- Web API
+  - Swashbuckle.AspNetCore
+  - Microsoft.AspNetCore.Authentication.JwtBearer
+- MVC App
+  - Microsoft.VisualStudio.Web.CodeGeneration.Design
+3) Create the folders and empty controllers in each project
+4) Create a new repo in GitHub
+5) Push the solution to the GitHub repo
+6) Add collaborators
+

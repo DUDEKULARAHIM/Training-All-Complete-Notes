@@ -1,0 +1,14 @@
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\bin\Debug\net10.0\StaticDemo.exe
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\bin\Debug\net10.0\StaticDemo.deps.json
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\bin\Debug\net10.0\StaticDemo.runtimeconfig.json
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\bin\Debug\net10.0\StaticDemo.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\bin\Debug\net10.0\StaticDemo.pdb
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.AssemblyInfoInputs.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.AssemblyInfo.cs
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.csproj.CoreCompileInputs.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\refint\StaticDemo.dll
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.pdb
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\StaticDemo.genruntimeconfig.cache
+C:\Users\2478819\Documents\Notes by SN Rao\Day 05\StaticDemo\StaticDemo\obj\Debug\net10.0\ref\StaticDemo.dll

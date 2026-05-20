@@ -1,0 +1,15 @@
+Design Patterns
+---------------
+* Design patterns are recommended solutions for common problems.
+1) Creational
+* Deal with problems associated with creating objects
+class Engine { }
+class Door { }
+class Car
+{
+  Engine engine;
+  Door[] doors;
+}
+- Singleton
+2) Structural
+3) Behavioral

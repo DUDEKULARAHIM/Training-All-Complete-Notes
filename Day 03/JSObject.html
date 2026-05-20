@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function jsObject() {
+                var emp = new Object();
+                emp.empId = 101;    // Properties
+                emp.empName = "Ramesh";
+                emp.salary = 35000;
+                // document.write("<BR/>Emp ID: " + emp.empId);
+                // document.write("<BR/>Name: " + emp.empName);
+                // document.write("<BR/>Salary: " + emp["salary"]);
+                for(p in emp)
+                    document.write("<BR/>" + p + ": " + emp[p]);
+                emp.increment = function(amt) {     // Method
+                    this.salary += amt;
+                };
+                emp.increment(1000);
+                document.write("<BR/>Salary: " + emp["salary"]);
+                var emp2 = new Object();
+            }
+        </script>
+    </head>
+    <body onload="jsObject()">
+    </body>
+</html>

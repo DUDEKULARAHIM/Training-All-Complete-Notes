@@ -1,0 +1,9 @@
+CREATE DATABASE CTSDB
+
+USE CTSDB
+
+CREATE TABLE Employee (
+    EmpId INT PRIMARY KEY,
+    EmpName VARCHAR(30) NOT NULL,
+    Salary MONEY CHECK (Salary > 0)
+)
